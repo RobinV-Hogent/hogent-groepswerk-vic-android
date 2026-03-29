@@ -1,0 +1,2 @@
+[*.{kt,kts}]
+disabled_rules = import-ordering # Added because IDEA does not respect alphabetical ordering (https://github.com/JetBrains/kotlin/pull/3336)
